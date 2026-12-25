@@ -20,7 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Chromium painted those letters with a fallback font.
 - **Subset fonts keep combining marks and variation selectors** (#595)
   - Thai, Devanagari and accented text could render as missing-glyph boxes.
-- **Quote `font-family` names in SVG output** (#000)
+- **Quote `font-family` names in SVG output** (#597)
   - Chromium ignored names such as `Source Sans 3` and painted its default font.
 
 ## [0.16.0] - 2026-12-23
